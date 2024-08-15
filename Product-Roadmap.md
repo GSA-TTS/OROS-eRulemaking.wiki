@@ -92,7 +92,7 @@ A large amount of agency users' time and effort in the rulemaking process is spe
   * The approach here will be to first incorporate the existing deduplication engine that currently operates in legacy FDMS v5. In subsequent versions we'll plan to iterate and test against this solution.
 
 ### **FAQ: What can I expect from a 0.1, or any 0.X version?**
-0.1 and 0.X versions are meant to be pre-production, pre-alpha/beta releases. These versions will be bundles of related functionality that we intend to be demo-able and testable by our team, users, and stakeholders to get iterative feedback on what's working, what can be improved, and what's missing and should be considered for subsequent versions. These 0.X releases will help us get into the cycle of quicker development cycles and feedback so that we can hone in on customer needs and requirements in an iterative way as we march towards eventual alpha, beta, and production releases.
+0.1 and 0.X versions are meant to be pre-production, pre-alpha/beta releases. So that means they will not be in a production environment, and not using live production data. These versions will be bundles of related functionality that we intend to be demo-able and testable by our team, users, and stakeholders in a testing environment to get iterative feedback on what's working, what can be improved, and what's missing and should be considered for subsequent versions. These 0.X releases will help us get into the practice of quicker design, development, and user feedback cycles so that we can hone in on needs and requirements in an iterative way as we march towards eventual alpha, beta, and production releases, while sharing our progress and journey with our users along the way.
 
 ## Design concepts and testing
 
