@@ -12,18 +12,42 @@ We are currently in the process of modernizing our platform in order to deliver 
 
 # Modernization Product Domains
 
-Our team conducted a capabilities mapping to document and audit the current functionality of both FDMS and regulations.gov. Using the current state capabilities and layering on potential new and future capabilities, we developed six product domains that encapsulate our current and future services. These domains are listed below.
+Our team conducted a capabilities mapping to document and audit the current functionality of both FDMS and regulations.gov. Using the current state capabilities and layering on potential new and future capabilities, we developed product domains that encapsulate our current and future services. This provides a framework to communicate areas of focus on our roadmap and to organize how we think about the product and what it does. These domains and their high-level capabilities are listed in the sections below.
 
-1. Docket and Document Management
+## 1. Docket and Document Management
+* Prepare docket - create new docket, add FR documents and upload documents
+* Manage phase and status
+* Create and manage team assignments
 
-2. Public Commenting
+## 2. Public Commenting
+* Write and submit a comment
+* Commenting API
+* Stay updated on the rulemaking process - tracking comments, updates on a rulemaking action
 
-3. Comment Processing and Analysis
+## 3. Comment Processing and Analysis
+* Process comments - receive, review, approve, post comments to regulations.gov
+* Upload comments received from other sources
+* Sort/Group comments by similarity - identify mass mail campaigns
+* Analyze comments - categorize comments, identify substantive comments
+* Exporting comments - download comments in a usable format, API
 
-4. Information Management and Analysis
+## 4. Regulatory Information Management
+* Find dockets, documents, comments via - browsing; keyword search, filter, sort; advanced search queries
+* Extensibility and interoperability across government systems - linking to related information from Federal Register, reginfo, GPO
 
-5. Analytics, Reporting and Compliance
+## 5. Reporting and Compliance
+* Custom, self-service reporting
 
-6. Learning, Training and Customer Support
+## 6. Learning, Training and Customer Support
+* Get help with an issue or feature - knowledge base, helpdesk
+* Learn about the product - in-product tooltips, guides, announcements, trainings
+* Learn about the rulemaking process (public users)
+* Stay updated on the latest changes
+
+## 7. User and Access Management
+* Add and manage agency users
+* Assign roles and permissions
+* Request API keys
+* Public user accounts - for advanced features
 
 
