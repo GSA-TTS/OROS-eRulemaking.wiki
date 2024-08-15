@@ -18,7 +18,7 @@ Docket management forms the core of our product's service to agencies, which is 
 * Uploading supporting materials and other document types
 * Managing docket phase
 
-Likely future scope:
+**Likely future scope:**
 * Assigning dockets and documents
 * Flagging and favoriting dockets
 * Bulk/batch changes to metadata
