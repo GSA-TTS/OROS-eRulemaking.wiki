@@ -45,6 +45,19 @@ A large amount of agency users' time and effort in the rulemaking process is spe
 
 # Next (Q1-Q2 2025)
 
+## 1. Docket and Document Management 0.2
+
+## 2. Comment Processing and Analysis 0.2
+
+## 3. Public Commenting 0.1
+
+## 4. Regulatory Information Management 0.1
+
 # Later (FY 2025)
 
+## Custom Reporting
+
+## Product Knowledge Base
+
+## Subsequent Iterations
 
