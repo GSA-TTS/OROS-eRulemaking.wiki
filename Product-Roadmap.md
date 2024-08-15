@@ -7,7 +7,7 @@ This quarter we will be starting our modernization efforts in earnest: ramping u
 * Dev/test/staging environments in FCS
 
 ## 2. Docket and Document Management 0.1
-Docket management forms the core of our product's service to agencies, which is why it is the first set of capabilities we have prioritized to build. This '0.1' version will be the first iteration of core features and will lay the basic foundation and structures for dockets and documents that we will be able to build and iterate upon in subsequent versions.
+Docket management forms the core of our product's service to agencies, which is why it is the first set of capabilities we have prioritized to build. This '0.1' version will be the first iteration of core features and will lay the basic foundation and structures for dockets and documents that we will build upon in subsequent versions.
 
 **Current scope includes:**
 * Creating a docket
