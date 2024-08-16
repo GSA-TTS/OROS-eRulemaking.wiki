@@ -1,5 +1,6 @@
 
-<img width="7344" alt="Modernization Roadmap" src="https://github.com/user-attachments/assets/06d24540-d223-414e-a47a-3849d993b8b2">
+![Modernization Roadmap](https://github.com/user-attachments/assets/d26b8a29-0574-4849-8ef4-10c769afdbee)
+
 
 [Modernization Roadmap.pdf](https://github.com/user-attachments/files/16641397/Modernization.Roadmap.pdf)
 
