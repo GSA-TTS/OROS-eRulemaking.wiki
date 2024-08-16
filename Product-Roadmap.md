@@ -1,3 +1,8 @@
+
+<img width="7344" alt="Modernization Roadmap" src="https://github.com/user-attachments/assets/06d24540-d223-414e-a47a-3849d993b8b2">
+
+[Modernization Roadmap.pdf](https://github.com/user-attachments/files/16641397/Modernization.Roadmap.pdf)
+
 # Now (Q4 2024)
 This quarter we will be starting our modernization efforts in earnest: ramping up our team, securing approvals for our architecture and tooling, beginning to build essential infrastructure, and beginning core capability development centered around docket and document management and comment processing. In addition we are testing and iterating on the overall design concepts for the public and agency user experience in the product.
 
