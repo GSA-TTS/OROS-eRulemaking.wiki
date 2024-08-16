@@ -1,5 +1,5 @@
 # Now (Q4 2024)
-This quarter we will be starting our modernization efforts in earnest: ramping up our team, securing approvals for our architecture and tooling, beginning to build essential infrastructure, and finally beginning core capability development centered around docket and document management and comment processing. In addition we are testing and iterating on the overall design concepts for the public and agency user experience in the product.
+This quarter we will be starting our modernization efforts in earnest: ramping up our team, securing approvals for our architecture and tooling, beginning to build essential infrastructure, and beginning core capability development centered around docket and document management and comment processing. In addition we are testing and iterating on the overall design concepts for the public and agency user experience in the product.
 
 ## 1. Platform architecture design
 * Detailed target architecture design & approvals
