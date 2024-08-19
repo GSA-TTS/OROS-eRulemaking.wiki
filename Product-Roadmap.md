@@ -83,13 +83,16 @@ Build the foundational features of public commenting including:
 * Write and submit a comment on a document open for comment
 
 
-## 4. Regulatory Information Management 0.1
+## 4. Search, Browse, Filter 0.1
+
 
 # Later (FY 2025)
 
-## Custom Reporting
+* Docket & Document Management 0.3+ (Workflow Management)
+* Comment Analysis 0.3+ (more advanced features)
+* Search, Browse, Filter 0.2+ (more advanced search)
+* Public Commenting 0.2+
+* Custom Reporting & Analytics 0.1
+* Product Knowledge Base and Training Plans
 
-## Product Knowledge Base
-
-## Subsequent Iterations
 
