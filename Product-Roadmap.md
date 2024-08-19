@@ -9,8 +9,15 @@ This quarter we will be starting our modernization efforts in earnest: ramping u
 
 ## 1. Platform architecture design
 * Detailed target architecture design & approvals
+  * Cloud native deployment of RegTech friendly runtime
+  * Event based ledger to capture what's going on within the whole system
 * Build essential infrastructure to support core capability development
+  * Fully customizable UI that are familiar to existing users
+  * Integrated testing framework for API and UI use cases
 * Dev/test/staging environments in FCS
+  * CI/CD pipeline from Development to Release
+  * FISMA compliant with role based access
+
 
 ## 2. Docket and Document Management 0.1
 Docket management forms the core of our product's service to agencies, which is why it is the first set of capabilities we have prioritized to build. This '0.1' version will be the first iteration of core features and will lay the basic foundation and structures for dockets and documents that we will build upon in subsequent versions.
