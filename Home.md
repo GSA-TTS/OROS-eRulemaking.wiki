@@ -42,7 +42,7 @@ Our team conducted a capabilities mapping to document and audit the current func
 * Analyze comments - categorize comments, identify substantive comments
 * Exporting comments - download comments in a usable format, API
 
-## 4. Regulatory Information Management
+## 4. Search, Browse, & Filter
 * Find dockets, documents, comments via - browsing; keyword search, filter, sort; advanced search queries
 * Extensibility and interoperability across government systems - linking to related information from Federal Register, reginfo, GPO
 
