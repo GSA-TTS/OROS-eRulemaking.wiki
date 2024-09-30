@@ -2,9 +2,9 @@
 
 ## Q1 FY2025
 
-* ~~Docket and document management~~
-* ~~Federal Register Feed~~
-* ~~Adding documents, dockets, supporting material~~, and comments
+* ~~Docket and document management~~ **Completed: 9/24**
+* ~~Federal Register Feed~~ **Completed: 9/24**
+* ~~Adding documents, dockets, supporting material~~, and comments **Est. Completion: 11/24**
 * Phase Sequencing
 * Tabs and Scenarios
 
