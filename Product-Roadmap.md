@@ -5,7 +5,7 @@
 
 
 # Now (Q1 2025)
-This quarter we will be starting our modernization efforts in earnest: ramping up our team, securing approvals for our architecture and tooling, beginning to build essential infrastructure, and beginning core capability development centered around docket and document management and comment processing. In addition we are testing and iterating on the overall design concepts for the public and agency user experience in the product.
+This quarter we will be starting our modernization efforts in earnest (contingent on contract award): ramping up our team, progressing our architecture design to high fidelity, building out essential platform components in a sandbox environment, and beginning core capability development centered around docket and document management and comment processing. We will be continuing our ongoing user research efforts with a focus this quarter on comment processing and analysis workflows. 
 
 ## 1. Docket and Document Management 0.1
 Docket management forms the core of our product's service to agencies, which is why it is the first set of capabilities we have prioritized to build. This '0.1' version will be the first iteration of core features and will lay the basic foundation and structures for dockets and documents that we will build upon in subsequent versions.
@@ -16,7 +16,7 @@ Docket management forms the core of our product's service to agencies, which is 
 * Adding a Federal Register document
   * Search for an FR document and add it to a docket
   * Add document details and metadata
-* Uploading supporting materials and other document types
+* Uploading supporting documents and other document types
 * Managing docket phase
 
 **Likely future scope:**
@@ -43,7 +43,7 @@ A large amount of agency users' time and effort in the rulemaking process is spe
   * Cloud native deployment of RegTech friendly runtime
   * Event based ledger to capture what's going on within the whole system
 * Build essential infrastructure to support core capability development
-  * Fully customizable UI that are familiar to existing users
+  * Customizable UI familiar to existing users
   * Integrated testing framework for API and UI use cases
 * Dev/test/staging environments in FCS
   * CI/CD pipeline from Development to Release
