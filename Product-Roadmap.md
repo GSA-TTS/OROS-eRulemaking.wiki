@@ -4,7 +4,7 @@
 [Modernization Roadmap](https://github.com/user-attachments/files/17298993/Modernization.Roadmap.2.pdf)
 
 
-# Now (Q1 2025)
+# Now (Q1 FY2025, Oct-Dec)
 This quarter we will be starting our modernization efforts in earnest (contingent on contract award): ramping up our team, progressing our architecture design to high fidelity, building out essential platform components in a sandbox environment, and beginning core capability development centered around docket and document management and comment processing. We will be continuing our ongoing user research efforts with a focus this quarter on comment processing and analysis workflows. 
 
 ## 1. Docket and Document Management 0.1
