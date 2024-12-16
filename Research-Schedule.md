@@ -4,9 +4,8 @@
 
 * ~~Docket and document management~~ **Completed: 9/24**
 * ~~Federal Register Feed~~ **Completed: 9/24**
-* ~~Adding documents, dockets, supporting material~~, and comments **Est. Completion: 11/24**
-* Phase Sequencing
-* Tabs and Scenarios
+* ~~Adding documents, dockets, supporting material~~ **Completed 10/24**
+* ~~Flagging/favoriting~~ **Completed 12/24**
 
 ## Q2 FY2025
 
@@ -14,6 +13,8 @@
 * Comment Clustering fka deduplication
 * Work Queue/Case Management
 * Metadata/indexing
+* Phase Sequencing
+* Tabs and Scenarios
 
 ## FY2025 + 
 
