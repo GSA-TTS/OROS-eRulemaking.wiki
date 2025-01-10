@@ -1,7 +1,5 @@
 
-<img width="6928" alt="Modernization Roadmap (3)" src="https://github.com/user-attachments/assets/10d8b31f-961c-4821-886c-ed46d3446883">
-
-[Modernization Roadmap](https://github.com/user-attachments/files/17298993/Modernization.Roadmap.2.pdf)
+![image](https://github.com/user-attachments/assets/b9abcbce-e5e0-4e24-b47a-958fe84886e6)
 
 
 # Now (Q2 FY2025, Jan - Mar)
