@@ -4,11 +4,11 @@
 [Modernization Roadmap](https://github.com/user-attachments/files/17298993/Modernization.Roadmap.2.pdf)
 
 
-# Now (Q1 FY2025, Oct-Dec)
-This quarter we will be starting our modernization efforts in earnest (contingent on contract award): ramping up our team, progressing our architecture design to high fidelity, building out essential platform components in a sandbox environment, and beginning core capability development centered around docket and document management and comment processing. We will be continuing our ongoing user research efforts with a focus this quarter on comment processing and analysis workflows. 
+# Now (Q2 FY2025, Jan - Mar)
+The goal for this quarter is to develop and test the initial versions of docket management, comment management, and commenting. These three capabilities make up our service’s core functions; by the end of the quarter we aim to demonstrate the end-to-end functionality of creating/managing a docket on the agency side, writing and submitting a comment on the public side, and performing initial reviews and processing of the comments back on the agency side. To support these capabilities, we will be continuing to build out our platform enabling tech and working on user access and management.
 
 ## 1. Docket and Document Management 0.1
-Docket management forms the core of our product's service to agencies, which is why it is the first set of capabilities we have prioritized to build. This '0.1' version will be the first iteration of core features and will lay the basic foundation and structures for dockets and documents that we will build upon in subsequent versions.
+Docket management forms the core of our product's service to agencies - the ability to manage and create dockets for rulemaking actions or other nonrulemaking activities. This initial version will be the first iteration of core features and will lay the basic foundation and structures for dockets and documents.
 
 **Current scope includes:**
 * Creating a docket
@@ -16,10 +16,10 @@ Docket management forms the core of our product's service to agencies, which is 
 * Adding a Federal Register document
   * Search for an FR document and add it to a docket
   * Add document details and metadata
-* Uploading supporting documents and other document types
+* Uploading supporting materials and other document types
 * Managing docket phase
 
-**Likely future scope:**
+**Likely future scope/in research:**
 * Assigning dockets and documents
 * Flagging and favoriting dockets
 * Bulk/batch changes to metadata
@@ -27,7 +27,7 @@ Docket management forms the core of our product's service to agencies, which is 
 * Inherit structured metadata from OFR/GPO
 
 ## 2. Comment Processing and Analysis 0.1
-A large amount of agency users' time and effort in the rulemaking process is spent reviewing and analyzing comments received by the public. We are prioritizing these needs highly in modernization, as it is the domain that we believe we can make the largest gains in efficiency and utility for agencies. This 0.1 version will focus primarily on comment processing and identification of mass mail campaigns.
+We know that a significant amount of agency users' time and effort in the rulemaking process is spent reviewing and analyzing public comments. This is a top priority in modernization, as the new architecture will enable us to deliver on functionality that increases efficiency and utility for agency customers. This 0.1 version will focus primarily on comment processing and the identification of mass mail campaigns.
 
 **Current scope includes:**
 * Foundational comment management & processing
@@ -38,22 +38,24 @@ A large amount of agency users' time and effort in the rulemaking process is spe
   * Cluster comments based on text similarity and matching
   * The approach here will be to first incorporate the existing deduplication engine that currently operates in legacy FDMS v5. In subsequent versions we'll plan to iterate and test against this solution.
 
-## 3. Platform technology enablers
-* Detailed target architecture design & approvals
-  * Cloud native deployment of RegTech friendly runtime
-  * Event based ledger to capture what's going on within the whole system
-* Build essential infrastructure to support core capability development
-  * Customizable UI familiar to existing users
-  * Integrated testing framework for API and UI use cases
-* Dev/test/staging environments in FCS
-  * CI/CD pipeline from Development to Release
-  * FISMA compliant with role based access
+## 3. Public Commenting 0.1
+Build the foundational features of public commenting including:
+* Select and view a docket and documents
+* Write and submit a comment on a document open for comment
+* Have those comments received on the agency side
+
+## 4. Search, Browse, Filter 0.1
+Build the foundational features of being able to efficiently search and find relevant dockets, documents, and comments 
+
+## 5. User Access and Management
+
+## 5. Platform technology enablers
 
 
 ### **FAQ: What can I expect from a 0.1, or any 0.X version?**
 0.1 and 0.X versions are meant to be pre-production, pre-alpha/beta releases. So that means they will not be in a production environment, and not using live production data. These versions will be bundles of related functionality that we intend to be demo-able and testable by our team, users, and stakeholders in a testing environment to get iterative feedback on what's working, what can be improved, and what's missing and should be considered for subsequent versions. These 0.X releases will help us get into the practice of quicker design, development, and user feedback cycles so that we can hone in on needs and requirements in an iterative way as we march towards eventual alpha, beta, and production releases, while sharing our progress and journey with our users along the way.
 
-# Next 6 months(Q2-Q3 2025)
+# Next 6 months(Q3-Q4 2025)
 
 ## 1. Docket and Document Management 0.2
 Iterating on learnings and feedback from 0.1, this version will likely focus on assignments, bulk actions, and structuring metadata. Scope may consider the following:
@@ -72,14 +74,6 @@ Iterating on learnings and feedback from 0.1, this version will likely focus on 
 * Approve comments
 * Post comments
 * Download comments
-
-## 3. Public Commenting 0.1
-Build the foundational features of public commenting including:
-* Select and view a docket and documents
-* Write and submit a comment on a document open for comment
-
-## 4. Search, Browse, Filter 0.1
-Build the foundational features of being able to efficiently search and find relevant dockets, documents, and comments 
 
 # Later (FY 2025)
 
