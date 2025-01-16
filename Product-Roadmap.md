@@ -1,6 +1,7 @@
 
 ![Modernization Roadmap (3)](https://github.com/user-attachments/assets/b520ceae-6af7-48de-ba19-856d1e17a668)
 
+[PDF form of Roadmap for zooming in](https://github.com/user-attachments/files/18445954/Modernization.Roadmap.4.pdf)
 
 # Now (Q2 FY2025, Jan - Mar)
 The goal for this quarter is to develop and test the initial versions of docket management, comment management, and commenting. These three capabilities make up our service’s core functions; by the end of the quarter we aim to demonstrate the end-to-end functionality of creating/managing a docket on the agency side, writing and submitting a comment on the public side, and performing initial reviews and processing of the comments back on the agency side. To support these capabilities, we will be continuing to build out our platform enabling tech and working on user access and management.
