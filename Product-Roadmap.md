@@ -1,9 +1,12 @@
 
-![image](https://github.com/user-attachments/assets/b9abcbce-e5e0-4e24-b47a-958fe84886e6)
+![Modernization Roadmap (3)](https://github.com/user-attachments/assets/b520ceae-6af7-48de-ba19-856d1e17a668)
 
 
 # Now (Q2 FY2025, Jan - Mar)
 The goal for this quarter is to develop and test the initial versions of docket management, comment management, and commenting. These three capabilities make up our service’s core functions; by the end of the quarter we aim to demonstrate the end-to-end functionality of creating/managing a docket on the agency side, writing and submitting a comment on the public side, and performing initial reviews and processing of the comments back on the agency side. To support these capabilities, we will be continuing to build out our platform enabling tech and working on user access and management.
+
+![Modernization Roadmap (2)](https://github.com/user-attachments/assets/64570c37-18c0-4d80-b5c3-a08b2f1a4596)
+
 
 ## 1. Docket and Document Management 0.1
 Docket management forms the core of our product's service to agencies - the ability to manage and create dockets for rulemaking actions or other nonrulemaking activities. This initial version will be the first iteration of core features and will lay the basic foundation and structures for dockets and documents.
