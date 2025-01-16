@@ -1,7 +1,7 @@
 
 ![Modernization Roadmap (3)](https://github.com/user-attachments/assets/b520ceae-6af7-48de-ba19-856d1e17a668)
 
-[PDF form of Roadmap for zooming in](https://github.com/user-attachments/files/18445954/Modernization.Roadmap.4.pdf)
+[PDF version of Roadmap for zooming in](https://github.com/user-attachments/files/18445954/Modernization.Roadmap.4.pdf)
 
 # Now (Q2 FY2025, Jan - Mar)
 The goal for this quarter is to develop and test the initial versions of docket management, comment management, and commenting. These three capabilities make up our service’s core functions; by the end of the quarter we aim to demonstrate the end-to-end functionality of creating/managing a docket on the agency side, writing and submitting a comment on the public side, and performing initial reviews and processing of the comments back on the agency side. To support these capabilities, we will be continuing to build out our platform enabling tech and working on user access and management.
@@ -38,7 +38,6 @@ We know that a significant amount of agency users' time and effort in the rulema
   * Uploading comments
 * Identify mass mail campaigns - (f.k.a deduplication) 
   * Cluster comments based on text similarity and matching
-  * The approach here will be to first incorporate the existing deduplication engine that currently operates in legacy FDMS v5. In subsequent versions we'll plan to iterate and test against this solution.
 
 ## 3. Public Commenting 0.1
 Build the foundational features of public commenting including:
@@ -46,10 +45,7 @@ Build the foundational features of public commenting including:
 * Write and submit a comment on a document open for comment
 * Have those comments received on the agency side
 
-## 4. Search, Browse, Filter 0.1
-Build the foundational features of being able to efficiently search and find relevant dockets, documents, and comments 
-
-## 5. User Access and Management
+## 4. User Access and Management
 
 ## 5. Platform technology enablers
 
@@ -76,6 +72,9 @@ Iterating on learnings and feedback from 0.1, this version will likely focus on 
 * Approve comments
 * Post comments
 * Download comments
+
+## 3. Search, Browse, Filter 0.1
+Build the foundational features of being able to efficiently search and find relevant dockets, documents, and comments 
 
 # Later (FY 2025)
 
