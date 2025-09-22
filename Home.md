@@ -34,6 +34,7 @@ Our team conducted a capabilities mapping to document and audit the current func
 * Write and submit a comment
 * Commenting API
 * Stay updated on the rulemaking process - tracking comments, updates on a rulemaking action
+* Bot detection and mitigation
 
 ## 3. Comment Processing and Analysis
 * Process comments - receive, review, approve, post comments to regulations.gov
