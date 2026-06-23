@@ -16,7 +16,10 @@ Agency staff analyze and adjudicate comments in one system instead of toggling b
 
 # Modernization Overview
 
-We are currently in the process of modernizing our platform in order to deliver a service that better meets the changing needs of agencies and the public.
+We are building the next generation of the platform (v7) while running and eventually decommissioning the current system (v6). The two run in parallel during the transition so that agencies and the public never lose access to a working system. As capabilities come online in v7 and prove out, the corresponding pieces of v6 are retired.
+
+This is a phased rollout, moving through alpha and beta stages to general availability, rather than a single cutover. That approach lets us validate with real users at each step and reduce the risk of a big-bang launch.
+
 
 ## Goals and Outcomes for Modernization
 
@@ -25,6 +28,8 @@ We are currently in the process of modernizing our platform in order to deliver 
 2. Unlock agency efficiency in processing and analyzing public comments
 
 3. Enhance the public user experience and engagement in the rulemaking process
+
+4. Decommission eRulemaking v6 without interruption of services
 
 # Modernization Product Domains
 
