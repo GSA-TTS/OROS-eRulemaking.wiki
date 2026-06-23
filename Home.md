@@ -35,24 +35,24 @@ This is a phased rollout, moving through alpha and beta stages to general availa
 
 A few principles guide how we’re sequencing the work:
 
-We prove the infrastructure works end-to-end before investing in polish.
-We start with manual workflows and automate once the foundation holds.
-Common workflows before edge cases, but the data model is designed to handle edge cases from day one so they don’t become technical debt later.
-One source of truth wherever shared data exists.
+* We prove the infrastructure works end-to-end before investing in polish.
+* We start with manual workflows and automate once the foundation holds.
+* Common workflows before edge cases, but the data model is designed to handle edge cases from day one so they don’t become technical debt later.
+* One source of truth wherever shared data exists.
 
 # What we are not doing
 
-* * We are not changing the legal or procedural requirements of rulemaking. We are modernizing the tools, not the law.
-* * We are not forcing agencies onto new workflows mid-stream. Migration is phased and coordinated.
-* * We are not rebuilding everything at once. Work is sequenced deliberately, and not every legacy feature will carry forward unchanged.
+* We are not changing the legal or procedural requirements of rulemaking. We are modernizing the tools, not the law.
+* We are not forcing agencies onto new workflows mid-stream. Migration is phased and coordinated.
+* We are not rebuilding everything at once. Work is sequenced deliberately, and not every legacy feature will carry forward unchanged.
 
 # Roadmap
 
 We organize the roadmap into three horizons. These describe direction and sequence, not fixed dates. As the program progresses, specific timelines are tracked in our detailed planning artifacts and shared with agency partners directly.
 
-* * NOW: the capabilities currently in active development as part of the core v7 build
-* * NEXT: the work sequenced to follow once the current build is established
-* * LATER: capabilities we intend to take on as the platform matures, scoped at a high level
+* NOW: the capabilities currently in active development as part of the core v7 build
+* NEXT: the work sequenced to follow once the current build is established
+* LATER: capabilities we intend to take on as the platform matures, scoped at a high level
 
 A more detailed roadmap is maintained internally and will be shared with agency partners as plans firm up. 
 
@@ -61,13 +61,13 @@ A more detailed roadmap is maintained internally and will be shared with agency 
 
 The platform's capabilities group into a set of product domains. These describe the areas of work the platform covers.
 
-* * ****Docket and document management:**** Creating, organizing, and maintaining the dockets and documents that make up a rulemaking record.
-* * ****Public experience:**** How members of the public find rules, understand them, and submit comments.
-* * ****Comment processing and analysis:**** Receiving, organizing, deduplicating, and routing public comments so agency staff can work through them efficiently.
-* * ****Search, browse, and filter:**** Finding rules, dockets, and documents across the platform.
-* * ****Reporting and compliance:**** Meeting the reporting, recordkeeping, and oversight obligations tied to federal rulemaking.
-* * ****Training and customer support:**** Helping agency users adopt and get value from the platform.
-* * ****User and access management:**** Managing accounts, roles, and permissions across agencies.
+* ****Docket and document management:**** Creating, organizing, and maintaining the dockets and documents that make up a rulemaking record.
+* ****Public experience:**** How members of the public find rules, understand them, and submit comments.
+* ****Comment processing and analysis:**** Receiving, organizing, deduplicating, and routing public comments so agency staff can work through them efficiently.
+* ****Search, browse, and filter:**** Finding rules, dockets, and documents across the platform.
+* ****Reporting and compliance:**** Meeting the reporting, recordkeeping, and oversight obligations tied to federal rulemaking.
+* ****Training and customer support:**** Helping agency users adopt and get value from the platform.
+* ****User and access management:**** Managing accounts, roles, and permissions across agencies.
 
 # About this Wiki
 
