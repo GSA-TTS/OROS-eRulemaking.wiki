@@ -35,10 +35,10 @@ This is a phased rollout, moving through alpha and beta stages to general availa
 
 A few principles guide how we’re sequencing the work:
 
-* * We prove the infrastructure works end-to-end before investing in polish.
-* * We start with manual workflows and automate once the foundation holds.
-* * Common workflows before edge cases, but the data model is designed to handle edge cases from day one so they don’t become technical debt later.
-* * One source of truth wherever shared data exists.
+We prove the infrastructure works end-to-end before investing in polish.
+We start with manual workflows and automate once the foundation holds.
+Common workflows before edge cases, but the data model is designed to handle edge cases from day one so they don’t become technical debt later.
+One source of truth wherever shared data exists.
 
 # What we are not doing
 
