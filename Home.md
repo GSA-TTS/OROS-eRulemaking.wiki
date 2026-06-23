@@ -31,48 +31,47 @@ This is a phased rollout, moving through alpha and beta stages to general availa
 
 4. Decommission eRulemaking v6 without interruption of services
 
+## How We're Approaching the Work 
+
+A few principles guide how we’re sequencing the work:
+
+* * We prove the infrastructure works end-to-end before investing in polish.
+* * We start with manual workflows and automate once the foundation holds.
+* * Common workflows before edge cases, but the data model is designed to handle edge cases from day one so they don’t become technical debt later.
+* * One source of truth wherever shared data exists.
+
+# What we are not doing
+
+* * We are not changing the legal or procedural requirements of rulemaking. We are modernizing the tools, not the law.
+* * We are not forcing agencies onto new workflows mid-stream. Migration is phased and coordinated.
+* * We are not rebuilding everything at once. Work is sequenced deliberately, and not every legacy feature will carry forward unchanged.
+
+# Roadmap
+
+We organize the roadmap into three horizons. These describe direction and sequence, not fixed dates. As the program progresses, specific timelines are tracked in our detailed planning artifacts and shared with agency partners directly.
+
+* * NOW: the capabilities currently in active development as part of the core v7 build
+* * NEXT: the work sequenced to follow once the current build is established
+* * LATER: capabilities we intend to take on as the platform matures, scoped at a high level
+
+A more detailed roadmap is maintained internally and will be shared with agency partners as plans firm up. 
+
+
 # Modernization Product Domains
 
-Our team conducted a capabilities mapping to document and audit the current functionality of both FDMS and regulations.gov. Using the current state capabilities and layering on potential new and future capabilities, we developed product domains that encapsulate our current and future services. This provides a framework to communicate areas of focus on our roadmap and to organize how we think about the product and what it does. These domains and their high-level capabilities are listed in the sections below.
+The platform's capabilities group into a set of product domains. These describe the areas of work the platform covers.
 
-## 1. Docket and Document Management
-* Prepare docket - create new docket, add FR documents and upload documents
-* Manage phase and status
-* Create and manage team assignments
+* * ****Docket and document management:**** Creating, organizing, and maintaining the dockets and documents that make up a rulemaking record.
+* * ****Public experience:**** How members of the public find rules, understand them, and submit comments.
+* * ****Comment processing and analysis:**** Receiving, organizing, deduplicating, and routing public comments so agency staff can work through them efficiently.
+* * ****Search, browse, and filter:**** Finding rules, dockets, and documents across the platform.
+* * ****Reporting and compliance:**** Meeting the reporting, recordkeeping, and oversight obligations tied to federal rulemaking.
+* * ****Training and customer support:**** Helping agency users adopt and get value from the platform.
+* * ****User and access management:**** Managing accounts, roles, and permissions across agencies.
 
-## 2. Public Commenting
-* Write and submit a comment
-* Commenting API
-* Stay updated on the rulemaking process - tracking comments, updates on a rulemaking action
-* Bot detection and mitigation
+# About this Wiki
 
-## 3. Comment Processing and Analysis
-* Process comments - receive, review, approve, post comments to regulations.gov
-* Upload comments received from other sources
-* Sort/Group comments by similarity - identify mass mail campaigns
-* Analyze comments - categorize comments, identify substantive comments
-* Exporting comments - download comments in a usable format, API
-
-## 4. Search, Browse, & Filter
-* Find dockets, documents, comments via - browsing; keyword search, filter, sort; advanced search queries
-* Extensibility and interoperability across government systems - linking to related information from Federal Register, reginfo, GPO
-
-## 5. Reporting and Compliance
-* Custom, self-service reporting
-
-## 6. Learning, Training and Customer Support
-* Get help with an issue or feature - knowledge base, helpdesk
-* Learn about the product - in-product tooltips, guides, announcements, trainings
-* Learn about the rulemaking process (public users)
-* Stay updated on the latest changes
-
-## 7. User and Access Management
-* Add and manage agency users
-* Assign roles and permissions
-* Request API keys
-* Public user accounts - for advanced features
-
-***
+This wiki is maintained by the eRulemaking program team within GSA OROS. It reflects the current state of the program and is updated as the work progresses. For questions, reach out to the program team.
 
 
 
