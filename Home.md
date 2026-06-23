@@ -7,7 +7,12 @@ Through the Federal Docket Management System (FDMS), we currently provide agenci
 
 # Product vision
 
-eRulemaking connects the public and regulatory agencies to empower public participation and improve agency efficiency in the rulemaking process by making regulatory information open, accessible, and simple to work with. 
+_Our vision is a modern, secure, and user-centered eRulemaking system that makes it easier for agencies to manage the regulatory process, and easier for the public to meaningfully participate in it._
+
+A member of the public can find the rule that affects them, understand it in plain language, comment, know that their comment landed, and understand what happens next. 
+
+Agency staff analyze and adjudicate comments in one system instead of toggling between systems. The regulatory ecosystem is connected through open standards, and everyone (public and agency alike) trusts the feedback loop.
+ 
 
 # Modernization Overview
 
